@@ -123,7 +123,7 @@ public:
     void setCreatesUniqueWindow(bool set);
 
     /*! \return true if the part creation has been cancelled (eg. by a user)
-     so it wasn't an error. Internal part's impelmentation should set it to true when needed.
+     so it wasn't an error. Internal part's implementation should set it to true when needed.
      False by default. */
     bool cancelled() const;
 

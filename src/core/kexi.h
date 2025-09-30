@@ -173,7 +173,7 @@ KEXICORE_EXPORT bool isKexiInstance();
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(Kexi::ViewModes)
 
-//! Displays information that feature "feature_name" is not availabe in the current application version
+//! Displays information that feature "feature_name" is not available in the current application version
 KEXICORE_EXPORT void KEXI_UNFINISHED(
     const QString& feature_name, const QString& extra_text = QString());
 

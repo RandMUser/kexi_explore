@@ -33,7 +33,7 @@ class KexiContextMessage;
 //! @short Handler for use with file Kexi-specific opening/saving widgets/dialogs
 /*! Make sure this object is destroyed before the handled file dialog
     or URL requester, otherwise recent dirs information will not be updated.
-    Alternativelly you can call saveRecentDir(). */
+    Alternatively you can call saveRecentDir(). */
 class KEXIEXTWIDGETS_EXPORT KexiStartupFileHandler : public QObject
 {
     Q_OBJECT
@@ -81,7 +81,7 @@ public:
     //! (by default first one is selected).
     void setDefaultExtension(const QString& ext);
 
-    /*! \return true if the current URL meets requies constraints
+    /*! \return true if the current URL meets requires constraints
     (i.e. exists or doesn't exist);
     shows appropriate message box if needed. */
     bool checkSelectedUrl();

@@ -32,7 +32,7 @@ class KDbConnection;
 /*! For now only pixmaps are supported
  @todo support any KPart-compatible objects and more...
 
- Use this class by acessing to its singleton: KexiBLOBBuffer::self().
+ Use this class by accessing to its singleton: KexiBLOBBuffer::self().
 
  This class is used for buffering BLOB data,
  to avoid duplicating object's data in memory and a need for loading (decoding)
@@ -62,7 +62,7 @@ class KDbConnection;
    Without buffering, it would be needed to load pixmap data again: what if the file
    it is loaded from is located remote and connection is slow? Memory would be also unnecessary doubled.
  - Undo/Redo framework requires to store previous property values. Having a reference defined
-   by a single interger, memory can be handled more effectively.
+   by a single integer, memory can be handled more effectively.
 
  Example use cases:
  A large pixmap file "abc.jpg" is loaded as QByteArray <b>once</b> and buffered:
@@ -70,7 +70,7 @@ class KDbConnection;
  Then, multiple image widgets are using "abc.jpg" for displaying.
  Duplicating an image widget means only duplicating it's properties
  like position and BLOB's id: BLOB itself (data of "abc.jpg") is not duplicated.
- Creating a new image widget and assiging the same "abc.jpg" pixmap, means only
+ Creating a new image widget and assigning the same "abc.jpg" pixmap, means only
  referencing KexiBLOBBuffer using the same identifier.
 */
 class KEXICORE_EXPORT KexiBLOBBuffer : public QObject
@@ -168,9 +168,9 @@ public:
      @param name The name for the object, usually a file name or empty
      @param caption The more friendly than name, can be based on file name or empty or
             defined by a user (this case is not yet used)
-     @param mimeType The mimeType for the object for easier and mor accurate decoding.
+     @param mimeType The mimeType for the object for easier and more accurate decoding.
      @param identifier Object's identifier. If positive, the "stored" flag for the data
-     will be set to true with \a identifer, otherwise (the default) the BLOB data will
+     will be set to true with \a identifier, otherwise (the default) the BLOB data will
      have "stored" flag set to false, and a new temporary identifier will be assigned. */
     Handle insertObject(const QByteArray& data, const QString& name,
                         const QString& caption, const QString& mimeType, Id_t identifier = 0);

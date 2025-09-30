@@ -280,7 +280,7 @@ void KexiDataSourceComboBox::slotActivated(int index)
 void KexiDataSourceComboBox::slotTextChanged(const QString &text)
 {
     Q_UNUSED(text)
-    //! @todo This place may be useful when we alow to enter values not being on the list
+    //! @todo This place may be useful when we allow to enter values not being on the list
 }
 
 QString KexiDataSourceComboBox::selectedPluginId() const

@@ -70,8 +70,8 @@ KEXICORE_EXPORT QString version();
   Notes for plugins implementors:  This class supports InternalPropertyMap interface,
   so supported internal properties affecting its behaviour are:
   - newObjectsAreDirty: True if newly created, unsaved objects are dirty. False by default.
-  - textViewModeCaption: custum i18n'd action text replacing standard "Text View" text.
-  - textViewModeToolTip: custum i18n'd action tool tip replacing standard "Switch to text view" text.
+  - textViewModeCaption: custom i18n'd action text replacing standard "Text View" text.
+  - textViewModeToolTip: custom i18n'd action tool tip replacing standard "Switch to text view" text.
     Used in for query's "SQL View".
   In general: a whole set of i18n'd action names, initialised on KexiPart::Part subclass ctor.
   The names are useful because the same action can have other name for each part,
@@ -110,9 +110,9 @@ public:
 
 //! @todo make it protected, outside world should use KexiProject
     /*! Removes any stored data pointed by \a item (example: table is dropped for table part).
-     From now this data is inaccesible, and \a item disappear.
+     From now this data is inaccessible, and \a item disappear.
      You do not need to remove \a item, or remove object's schema stored in the database,
-     beacuse this will be done automatically by KexiProject after successful
+     because this will be done automatically by KexiProject after successful
      call of this method. All object's data blocks are also automatically removed from database
      (from "kexi__objectdata" table).
      For this, a database connection associated with kexi project owned by \a win can be used.
@@ -129,7 +129,7 @@ public:
      (example: table name is altered in the database).
      For this, a database connection associated with kexi project owned by \a win can be used.
      You do not need to change \a item, and change object's schema stored in the database,
-     beacuse this is automatically handled by KexiProject.
+     because this is automatically handled by KexiProject.
 
      Database transaction is started by KexiProject before calling this method,
      and it will be rolled back if you return false here.
@@ -141,7 +141,7 @@ public:
     /*! Creates and returns a new temporary data for a window  \a window.
      This method is called on openInstance() once per dialog.
      Reimplement this to return KexiWindowData subclass instance.
-     Default implemention just returns empty KexiWindowData object. */
+     Default implementation just returns empty KexiWindowData object. */
     Q_REQUIRED_RESULT virtual KexiWindowData *createWindowData(KexiWindow *window);
 
     /*! Creates a new view for mode \a viewMode, \a item and \a parent. The view will be
@@ -220,7 +220,7 @@ protected:
 
     /*! Can be reimplemented if object data is extended beyond the default set of properties. This
      is the case for table and query schema objects, where object of KDbObject subclass is returned.
-     In this case value pointed by @a ownedByWindow is set to false. Default implemenatation returns
+     In this case value pointed by @a ownedByWindow is set to false. Default implementation returns
      owned KDbObject object (value pointed by @a ownedByWindow is set to true).
      @a ownedByWindow is required. */
     Q_REQUIRED_RESULT virtual KDbObject *loadSchemaObject(KexiWindow *window, const KDbObject &object,

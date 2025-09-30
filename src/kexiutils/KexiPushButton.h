@@ -64,7 +64,7 @@ public:
 
     /*! \property KexiPushButton::hyperlinkType
      * Sets the hyperlink type to
-     * The valid vaues are descibed by the  KexiPushButton::HyperlinkType enum
+     * The valid values are described by the KexiPushButton::HyperlinkType enum
      *
      * The default value is NoHyperlink
      */

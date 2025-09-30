@@ -34,7 +34,7 @@ class Part;
  * this class provides a datasource framework for e.g. tables and queries
  * using this framework one can query for
  *  - a list of datasources
- *  - the fileds in datasources
+ *  - the fields in datasources
  *  - variables (e.g. query variables)
  */
 class KEXICORE_EXPORT DataSource
@@ -44,7 +44,7 @@ public:
     virtual ~DataSource();
 
     /**
-     * @returns a list of fileds for the datasource
+     * @returns a list of fields for the datasource
      * @arg id is the document id for the source
      */
     virtual KDbFieldList *fields(KexiProject *project, const KexiPart::Item &item) = 0;

@@ -51,7 +51,7 @@ public:
     */
     KexiProjectData* selectedProjectData() const;
 
-    /*! Assigns a new project set \a prj_set. Old project set is not destoyed
+    /*! Assigns a new project set \a prj_set. Old project set is not destroyed
     - it is just left unassigned.
     If new project set is in error state (Object::error() == true), nothing is displayed. */
     void setProjectSet(KexiProjectSet* prj_set);

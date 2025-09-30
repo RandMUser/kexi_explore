@@ -62,7 +62,7 @@ public:
     const KDbTableViewColumn *column() const;
 
     /*! \return displayed field. This is equal to field() in typical case but can return a different field
-     definition if the column contains a lookup field. This distiction is especially used for
+     definition if the column contains a lookup field. This distinction is especially used for
      displaying data dependent on the type and specifics of the field definition
      (e.g. text type versus integer type). Note that to compute the editor's value
      we still use field(). */
@@ -96,7 +96,7 @@ public:
      You should set \a txt to a text representation of \a val,
      otherwise no text will be painted.
 
-     \a p can be 0 - in this case no painting should be performed, becasue caller only expects
+     \a p can be 0 - in this case no painting should be performed, because caller only expects
      that \a x, \a y_offset, \a w, \a h, \a txt parameters are tuned, if needed.
      \a p painter's pen is set to foreground color (usually black) that should be used to paint
      foreground information, if needed. For example boolean editor widget paints
@@ -142,7 +142,7 @@ public:
     virtual bool handleDoubleClick();
 
     /*! Handles copy action for value. The \a value is copied to clipboard in format appropriate
-     for the editor's impementation, e.g. for image cell it can be a pixmap.
+     for the editor's implementation, e.g. for image cell it can be a pixmap.
      For a special case (combo box), \a visibleValue can be provided,
      so it can be copied to the clipboard instead of unreadable \a value.
      For reimplementation. */
@@ -153,7 +153,7 @@ public:
     virtual int widthForValue(const QVariant &val, const QFontMetrics &fm);
 
     /*! \return total size of this editor, including any buttons, etc. (if present).
-     Reimplement this if you want to return more appropriate size. This impelmentation just
+     Reimplement this if you want to return more appropriate size. This implementation just
      returns QWidget::size(). */
     virtual QSize totalSize() const;
 
@@ -162,7 +162,7 @@ public:
      \return true a normal tooltip should be displayed (using QToolTip,) and false if
      no tooltip should be displayed or a custom tooltip was displayed internally (not yet supported).
      Default implementation does nothing and returns false.
-     If the cell is currentl focused (selected), \a focused is true. */
+     If the cell is currently focused (selected), \a focused is true. */
     virtual bool showToolTipIfNeeded(const QVariant& value, const QRect& rect, const QFontMetrics& fm,
                                      bool focused);
 
@@ -178,7 +178,7 @@ Q_SIGNALS:
 
 protected:
     /*! Sets \a v as view widget for this editor. The view will be assigned as focus proxy
-     for the editor, its events will be filtered, it will be resized when neede, and so on. */
+     for the editor, its events will be filtered, it will be resized as needed, and so on. */
     void setViewWidget(QWidget *v);
 
     /*! Moves child widget within the viewport if the parent is scrollview (otherwise does nothing).

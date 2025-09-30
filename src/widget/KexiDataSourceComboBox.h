@@ -30,7 +30,7 @@ class Item;
 }
 
 /**
- * A combo box listing availabe data sources (tables and queries)
+ * A combo box listing available data sources (tables and queries)
  * with icons. "Define query..." item can be also prepended.
  */
 class KEXIEXTWIDGETS_EXPORT KexiDataSourceComboBox : public KComboBox
@@ -56,7 +56,7 @@ public:
     bool isSelectionValid() const;
 
     /*! \return index of item identified by a plugin ID \a pluginId and name \a name.
-     Returs -1 of no such item exists. */
+     Returns -1 of no such item exists. */
     int findItem(const QString& pluginId, const QString& name);
 
 public Q_SLOTS:

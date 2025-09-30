@@ -122,7 +122,7 @@ public:
     Qt::Orientations resizeTrackingPolicy() const;
 
     //! Sets palette of the contents widget inheriting the message palette (background).
-    //! Calling it is needed after delayed insering of the child contents widgets.
+    //! Calling it is needed after delayed inserting of the child contents widgets.
     void setPaletteInherited();
 
 protected:

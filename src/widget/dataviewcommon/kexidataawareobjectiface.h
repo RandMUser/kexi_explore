@@ -60,7 +60,7 @@ class KexiRecordNavigatorIface;
   m_data = 0;
  \endcode
  This is not performed in KexiDataAwareObjectInterface because you may need
- to access m_data in your desctructor.
+ to access m_data in your destructor.
 */
 class KEXIDATAVIEWCOMMON_EXPORT KexiDataAwareObjectInterface
 {
@@ -124,7 +124,7 @@ public:
      Unless the flag is set, the widget inherits readOnly flag from it's data
      structure assigned with setData(). The default value if false.
 
-     This method is useful when you need to switch on the flag indepentently
+     This method is useful when you need to switch on the flag independently
      from the data structure.
      Note: it is not allowed to force readOnly off
      when internal data is readOnly - in that case the method does nothing.
@@ -566,7 +566,7 @@ public:
      Moreover, position (start, end) of the found value is also stored.
      Thus, the subsequent search will reuse this information to be able to start
      searching exactly after the previously found value (or before for "find previous" option).
-     The flags can be zeroed, what will lead to seaching from the first character
+     The flags can be zeroed, what will lead to searching from the first character
      of the current item (cell).
 
      \return true if value has been found, false if value has not been found,
@@ -635,7 +635,7 @@ protected:
 
     /*! @internal for implementation
      \return sorted column number for this widget or -1 if no column
-     is sorted witin GUI.
+     is sorted within GUI.
      This does not mean that the same sorting is performed within data member
      which is used by this widget, because the data could be changed in the meantime
      outside of this GUI widget.
@@ -655,7 +655,7 @@ protected:
     /*! @internal for implementation
      Updates GUI after sorting.
      After sorting you need to ensure current record and column
-     is visible to avoid user confusion. For exaple, in KexiTableView
+     is visible to avoid user confusion. For example, in KexiTableView
      implementation, current cell is centered (if possible)
      and updateContents() is called. */
     virtual void updateGUIAfterSorting(int previousRecord) = 0;
@@ -693,7 +693,7 @@ protected:
     /*! @internal
      Creates editor structure without filling it with data.
      Used in createEditor() and few places to be able to display cell contents
-     dependending on its type. If \a ignoreMissingEditor is false (the default),
+     depending on its type. If \a ignoreMissingEditor is false (the default),
      and editor cannot be instantiated, current record editing (if present) is cancelled.
      */
     virtual KexiDataItemInterface *editor(int col, bool ignoreMissingEditor = false) = 0;

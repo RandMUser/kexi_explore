@@ -39,7 +39,7 @@ class KGuiItem;
  or data-aware forms.
 
  You can plug KexiRecordNavigator object to your data-aware object in two ways:
- 1) By connectiong appropriate signals to slots (prevButtonClicked(), etc.)
+ 1) By connecting appropriate signals to slots (prevButtonClicked(), etc.)
  2) A bit cleaner way: by inheriting from KexiRecordNavigatorHandler interface
     in your data-aware class and implementing all it's prototype methods like
     moveToRecordRequested(), and then calling setRecordHandler()

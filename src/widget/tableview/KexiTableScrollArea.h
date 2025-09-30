@@ -285,7 +285,7 @@ public Q_SLOTS:
      If \a set is false, user cannot resize the column.
      This is equivalent of QHeaderView::setResizeMode(column, QHeaderView::Fixed).
      In both cases the column is initially resized to its default size and can be resized
-     programatically afterwards using setColumnWidth(int, int).
+     programmatically afterwards using setColumnWidth(int, int).
       */
     void setColumnResizeEnabled(int column, bool set);
 
@@ -295,7 +295,7 @@ public Q_SLOTS:
      If \a set is false, user cannot resize the columns.
      This is equivalent of QHeaderView::setResizeMode(QHeaderView::Fixed).
      In both cases columns are initially resized to their default sizes and can be resized
-     programatically afterwards using setColumnWidth(int, int). */
+     programmatically afterwards using setColumnWidth(int, int). */
     void setColumnsResizeEnabled(bool set);
 
     /*! Maximizes widths of columns selected by \a columnList, so the horizontal
@@ -585,7 +585,7 @@ protected:
 
     /*! Used in key event: \return true if event \a e should execute action \a action_name.
      Action shortcuts defined by shortCutPressed() are reused, if present, and if \a e matches
-     given action's shortcut - false is returned (beause action is already performed at main
+     given action's shortcut - false is returned (because action is already performed at main
      window's level).
     */
     bool shortCutPressed(QKeyEvent *e, const QString &action_name);

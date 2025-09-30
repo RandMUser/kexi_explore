@@ -236,7 +236,7 @@ public:
 
      If \a suggestedCaption is not empty, it will be set as a caption
      (with number suffix, to avoid duplicated, e.g. "employees7"
-     for "employees" sugested name). Name will be then built based
+     for "employees" suggested name). Name will then be built based
      on this caption using KDb::stringToIdentifier().
 
      This method is used before creating new object.
@@ -260,7 +260,7 @@ public:
     void deleteUnstoredItem(KexiPart::Item *item);
 
     /**
-     * @returns parts metioned in the project meta tables but not available locally
+     * @returns parts mentioned in the project meta tables but not available locally
      */
     KexiPart::MissingPartsList missingParts() const;
 

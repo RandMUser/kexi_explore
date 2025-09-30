@@ -229,10 +229,10 @@ KexiRelationsConnection::matchesPoint(const QPoint &p, int tolerance)
     if (!we.contains(p))
         return false;
 
-    /** get our coordinats
+    /** get our coordinates
      *  you know what i mean the x1, y1 is the top point
      *  and the x2, y2 is the bottom point
-     *  (quite tirvial :) although that was the entrace to the magic
+     *  (quite tirvial :) although that was the entrance to the magic
      *  gate...
      */
 

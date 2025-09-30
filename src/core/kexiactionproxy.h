@@ -36,7 +36,7 @@ class KexiActionProxy;
 
  For example, with KexiQueryDesignerSqlEditor class we're using KTextEdit
  (or KTextEditor::View) that's not shared-action-aware. So it's needed to connect
- e.g. "edit_undo" shared action to undo() slot, and so on. It is impelmented in more
+ e.g. "edit_undo" shared action to undo() slot, and so on. It is implemented in more
  generic way by implementing KTextEdit_SharedActionConnector class,
  so the connection can be reused many times by just allocating KTextEdit_SharedActionConnector
  object for any KTextEditor when required (not only within KexiQueryDesignerSqlEditor).
@@ -105,7 +105,7 @@ protected:
 
     /*! Plugs action named \a action_name to a widget \a w, so the action is visible on this widget
      as an item. \a w will typically be a menu, popup menu or a toolbar.
-     Does nothing if no action found, so generally this is safer than just caling e.g.
+     Does nothing if no action found, so generally this is safer than just calling e.g.
      <code> action("myaction")->plug(myPopup); </code>
      \sa action(), QWidget::addAction(QAction*) */
     void plugSharedAction(const QString& action_name, QWidget* w);
@@ -116,7 +116,7 @@ protected:
 
     /*! Like above, but creates alternative action as a copy of \a action_name,
      with \a alternativeText set. When this action is activated, just original action
-     specified by \a action_name is activated. The aternative action has autmatically set name as:
+     specified by \a action_name is activated. The alternative action has automatically set name as:
      action_name + "_alt". The new action's owner is \a w. You can delete
      this action without informing action proxy about this.
      \return newly created action or 0 if \a action_name not found. */

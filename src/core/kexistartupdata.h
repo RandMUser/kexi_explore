@@ -72,11 +72,11 @@ public:
     KexiStartupData::Import importActionData() const;
 
     /*! \return true if the Design Mode is forced for this project.
-      Used on startup (by --design-mode comman line switch). */
+      Used on startup (by --design-mode command line switch). */
     bool forcedDesignMode() const;
 
     /*! \return true if the User Mode is forced for this project.
-      Used on startup (by --user-mode comman line switch).
+      Used on startup (by --user-mode command line switch).
       By default this is false. */
     bool forcedUserMode() const;
 
