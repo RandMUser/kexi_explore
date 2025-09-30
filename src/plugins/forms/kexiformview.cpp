@@ -1203,7 +1203,7 @@ KexiFormView::insertAutoFields(const QString& sourcePartClass, const QString& so
         subGroup->redo();
 
         //set data source and caption
-        //-we don't need to use PropertyCommand here beacause we don't need UNDO
+        //-we don't need to use PropertyCommand here because we don't need UNDO
         // for these single commands
 
         //resize again because autofield's type changed what can lead to changed sizeHint()

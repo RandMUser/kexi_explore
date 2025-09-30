@@ -172,6 +172,6 @@ Group: Recent Dirs
   and "Create new project" file dialog of Startup Dialog
 -OpenExistingOrCreateNewProject [URL list] (default: empty)
 
-# A list of recent displayed directories in a file dialogs used for dowloading
+# A list of recent displayed directories in a file dialogs used for downloading
   example databases (Get Hot New Stuff)
 TODO: -DownloadExampleDatabases [URL list] (default: empty)

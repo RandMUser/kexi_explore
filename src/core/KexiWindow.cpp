@@ -421,7 +421,7 @@ tristate KexiWindow::switchToViewMode(
     const bool designModePreloadedForTextModeHack = isDesignModePreloadedForTextModeHackUsed(newViewMode);
     tristate res = true;
     if (designModePreloadedForTextModeHack) {
-        /* A HACK: open design BEFORE text mode: otherwise Query schema becames crazy */
+        /* A HACK: open design BEFORE text mode: otherwise Query schema becomes crazy */
         bool _proposeOpeningInTextViewModeBecauseOfProblems = false; // used because even if opening the view failed,
         // text view can be opened
         res = switchToViewMode(Kexi::DesignViewMode, staticObjectArgs, &_proposeOpeningInTextViewModeBecauseOfProblems);

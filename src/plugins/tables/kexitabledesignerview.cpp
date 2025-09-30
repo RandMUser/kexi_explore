@@ -759,7 +759,7 @@ void KexiTableDesignerView::slotBeforeCellChanged(
 
         if (d->updatePropertiesVisibility(fieldType, set, changeDataTypeCommand)
                 || forcePropertySetReload) {
-            //properties' visiblility changed: refresh prop. set
+            //properties' visibilility changed: refresh prop. set
             propertySetReloaded(true);
         }
 
@@ -989,7 +989,7 @@ void KexiTableDesignerView::slotPropertyChanged(KPropertySet& set, KProperty& pr
                                     changeFieldTypeCommand);
 
         d->updatePropertiesVisibility(newType, set);
-        //properties' visiblility changed: refresh prop. set
+        //properties' visibilility changed: refresh prop. set
         propertySetReloaded(true);
         d->slotPropertyChanged_subType_enabled = true;
 
@@ -1048,7 +1048,7 @@ void KexiTableDesignerView::slotPropertyChanged(KPropertySet& set, KProperty& pr
         d->updatePropertiesVisibility(
             KDbField::typeForString(set["subType"].value().toString()), set, toplevelCommand);
         addHistoryCommand(toplevelCommand, false /* !execute */);
-        //properties' visiblility changed: refresh prop. set
+        //properties' visibilility changed: refresh prop. set
         propertySetReloaded(true/*preservePrevSelection*/);
         d->slotPropertyChanged_primaryKey_enabled = true;
     }
@@ -1183,7 +1183,7 @@ tristate KexiTableDesignerView::buildSchema(KDbTableSchema &schema, bool beSilen
     //check for pkey; automatically add a pkey if user wanted
     if (!d->primaryKeyExists) {
         if (beSilent) {
-            //qDebug() << "no primay key defined...";
+            //qDebug() << "no primary key defined...";
         } else {
             const int questionRes = KMessageBox::questionTwoActionsCancel(this,
                 xi18nc("@info",

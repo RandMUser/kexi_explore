@@ -218,11 +218,11 @@ public:
         bool useFrame;
         bool multiLine;
         bool execute;
-        //! true if the inline editor's bakground should be transparent (false by default)
+        //! true if the inline editor's background should be transparent (false by default)
         bool transparentBackground;
     };
 
-    /*! Sets up (if necessary) aguments for the inline editor used to edit the contents
+    /*! Sets up (if necessary) arguments for the inline editor used to edit the contents
        of the widget directly within the Form,
        e.g. creates a line edit to change the text of a label. @a args is
        used to pass the arguments back to the caller.

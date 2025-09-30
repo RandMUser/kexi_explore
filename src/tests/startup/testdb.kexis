@@ -17,7 +17,7 @@ version=1
 # The type of this section. Can be:
 # - database: a single database project together with 
 #   it's connection parameters
-# - connection: connection arameters only, without database name
+# - connection: connection parameters only, without database name
 #   user will be able to see a list of databases provided 
 #   for the connection and open one of them. (not yet implemented)
 type=database

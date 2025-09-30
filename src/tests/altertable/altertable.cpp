@@ -325,7 +325,7 @@ bool AlterTableTester::checkInternal(KexiWindow* window,
         }
         //test line loaded, load result
         if (resultStream.atEnd()) {
-            showError(QString("Result ends unexpectedly. There is at least one additinal test line: '")
+            showError(QString("Result ends unexpectedly. There is at least one additional test line: '")
                       + expectedLine + "'");
             return false;
         }

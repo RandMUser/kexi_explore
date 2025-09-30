@@ -65,7 +65,7 @@ public:
 
     virtual QSize sizeHint() const override;
 
-    //! Reimplemented after KexiDBAutoField: jsut sets \a cinfo without initializing a subwidget.
+    //! Reimplemented after KexiDBAutoField: just sets \a cinfo without initializing a subwidget.
     //! Initialization is performed by \ref setVisibleColumnInfo().
     void setColumnInfo(KDbConnection *conn, KDbQueryColumnInfo* cinfo) override;
 

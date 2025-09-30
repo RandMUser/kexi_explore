@@ -1395,7 +1395,7 @@ void FormIO::readChildNodes(ObjectTreeItem *item, Container *container, const QD
             else {
                 bool read = container->form()->library()->readSpecialProperty(
                                 w->metaObject()->className(), node, w, item);
-                if (!read) // the factory doesn't suport this property neither
+                if (!read) // the factory doesn't support this property neither
                     item->storeUnknownProperty(node);
             }
         }

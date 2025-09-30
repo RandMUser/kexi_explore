@@ -869,7 +869,7 @@ void Form::autoAssignTabStops()
     VerticalWidgetList list(toplevelContainer()->widget());
     HorizontalWidgetList hlist(toplevelContainer()->widget());
 
-    // 1. Collect all the containers, as we'll be sorting widgets groupped by containers
+    // 1. Collect all the containers, as we'll be sorting widgets grouped by containers
     QSet<Container*> containers;
 
     collectContainers(toplevelContainer()->objectTree(), containers);
@@ -2330,7 +2330,7 @@ void Form::changeFont()
     }
     if (widgetsWithFontProperty.isEmpty())
         return;
-    if (!oneFontSelected) //many different fonts selected: pick a font from toplevel conatiner
+    if (!oneFontSelected) //many different fonts selected: pick a font from toplevel container
         font = widget()->font();
 
     if (1 == widgetsWithFontProperty.count()) {

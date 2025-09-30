@@ -284,7 +284,7 @@ void
 ConnectionDialog::slotCellChanged(KDbRecordData *data, int col, QVariant*, KDbResultInfo*)
 {
     switch (col) {
-        // sender changed, we clear siganl and slot
+        // sender changed, we clear signal and slot
     case 1:
         (*data)[2] = QString("");
         // signal or receiver changed, we clear the slot cell

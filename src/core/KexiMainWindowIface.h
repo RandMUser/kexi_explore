@@ -200,7 +200,7 @@ public:
 
     /*! Saves window's \a window data. If window's data is never saved,
      user is asked for name and title, before saving (see getNewObjectInfo()).
-     \return true on successul saving or false on error.
+     \return true on successful saving or false on error.
      If saving was cancelled by user, cancelled is returned.
      \a messageWhenAskingForName is a i18n'ed text that will be visible
      within name/caption dialog (see KexiNameDialog), which is popped
@@ -226,7 +226,7 @@ public:
      \return 0 if no windows found. */
     virtual KexiWindow *openedWindowFor(const KexiPart::Item* item) = 0;
 
-    /*! Parametrs for query with given id. */
+    /*! Parameters for query with given id. */
     virtual QList<QVariant> currentParametersForQuery(int queryId) const = 0;
 
     //! \return query schema currently unsaved (edited) in a window corresponding to Kexi object identified by \a identifier.
@@ -250,7 +250,7 @@ public:
 
     /*! Displays a dialog for entering object's name and title.
      Used on new object saving.
-     \return true on successul closing or cancelled on cancel returned.
+     \return true on successful closing or cancelled on cancel returned.
      It's unlikely to have false returned here.
      \a messageWhenAskingForName is a i18n'ed text that will be visible
      within name/caption dialog (see KexiNameDialog).

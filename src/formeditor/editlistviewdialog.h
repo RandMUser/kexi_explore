@@ -40,7 +40,7 @@ namespace KFormDesigner
 {
 
 //! A dialog to edit the contents of a listview (KListView or QListView)
-/*! The dialog contains two pages, one to edit columns and one to edit ist items.
+/*! The dialog contains two pages, one to edit columns and one to edit list items.
  KPropertyEditorView is used in columns to edit column properties
  (there are two properties not supported by Qt Designer: 'width' and 'resizable').
  The user can enter list contents inside the list

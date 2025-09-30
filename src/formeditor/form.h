@@ -323,13 +323,13 @@ public:
         the widget specific part is added (menu from the factory and buddy selection). */
     void createContextMenu(QWidget *w, Container *container, const QPoint& menuPos, ContextMenuTarget target);
 
-    //! @return true if snapping to grid is enabled. The defalt value is false.
+    //! @return true if snapping to grid is enabled. The default value is false.
     bool isSnapToGridEnabled() const;
 
     //! Sets state of snapping to grid to @a enabled.
     void setSnapToGridEnabled(bool enabled);
 
-    //! @return size of grid. Positive values make sense here. The defalt value is 0.
+    //! @return size of grid. Positive values make sense here. The default value is 0.
     //! @todo make gridSize configurable at global level
     int gridSize() const;
 
@@ -365,7 +365,7 @@ public:
     void resetSelectedConnection();
 #endif
 
-    //! @return state ofthe Form, i.e. the current operation like inserting a widget or selecting.
+    //! @return state of the Form, i.e. the current operation like inserting a widget or selecting.
     State state() const;
 
     //! selection flags used in methods like selectWidget()
@@ -478,7 +478,7 @@ public Q_SLOTS:
     /*! Deletes the selected widget in active Form and all of its children. */
     void deleteWidget();
 
-    /*! Copies the slected widget and all its children of the active Form using an XML representation. */
+    /*! Copies the selected widget and all its children of the active Form using an XML representation. */
     void copyWidget();
 
     /*! Cuts (ie Copies and deletes) the selected widget and all its children of
@@ -490,7 +490,7 @@ public Q_SLOTS:
       indicate the new position of the widget, or at the position of the contextual menu if there is one. */
     void pasteWidget();
 
-    /*! Selects all toplevel widgets in trhe current form. */
+    /*! Selects all toplevel widgets in the current form. */
     void selectAll();
 
     /*! Clears the contents of the selected widget(s) (eg for a line edit or a listview). */
@@ -567,7 +567,7 @@ protected Q_SLOTS:
     \ref modified() is called. */
     void slotFormRestored();
 
-    /*!  This function is called every time a property is modifed.  It also takes
+    /*! This function is called every time a property is modified.  It also takes
      care of saving set and enum properties. */
     void slotPropertyChanged(KPropertySet& set, KProperty& property);
 

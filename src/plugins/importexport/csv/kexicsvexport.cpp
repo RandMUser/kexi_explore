@@ -249,7 +249,7 @@ bool KexiCSVExport::exportData(KDbConnection* conn, KDbTableOrQuerySchema *table
                 APPEND(cursor->value(real_i).toTime().toString(Qt::ISODate));
             } else if (isBLOB[real_i]) { //BLOB is escaped in a special way
                 if (hasTextQuote)
-//! @todo add options to suppport other types from KDbBLOBEscapingType enum...
+//! @todo add options to support other types from KDbBLOBEscapingType enum...
                     APPEND(textQuote + KDb::escapeBLOB(cursor->value(real_i).toByteArray(),
                                                        KDb::BLOBEscapingType::Hex) + textQuote);
                 else

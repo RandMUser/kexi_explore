@@ -110,7 +110,7 @@ public:
      \a mode is one of Kexi::ViewMode enum elements.
      The flags are used e.g. for testing by KexiMainWindow, if actions
      of switching to given view mode is available.
-     This member is intialised in KexiPart that creates this window object. */
+     This member is initialised in KexiPart that creates this window object. */
     bool supportsViewMode(Kexi::ViewMode mode) const;
 
     /*! \return information about supported view modes. */
@@ -214,7 +214,7 @@ public Q_SLOTS:
      reimplement it). */
     void sendDetachedStateToCurrentView();
 
-    /*! W're informing the current view about performed atttaching by calling
+    /*! We're informing the current view about performed attaching by calling
      KexiView::parentDialogAttached(), so the view can react on this event
      (by default KexiView::parentDialogAttached() does nothing, you can
      reimplement it). */

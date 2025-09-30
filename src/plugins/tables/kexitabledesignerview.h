@@ -157,7 +157,7 @@ protected Q_SLOTS:
     /*! Undoes the recently performed action. */
     void slotUndo();
 
-    /*! Redoes the recently undoed action. */
+    /*! Redoes the recently undone action. */
     void slotRedo();
 
     /*! Simulates real execution of the Alter Table. For debugging. */
@@ -170,7 +170,7 @@ protected:
     void initData();
 
     /*! Creates a new property set for \a field.
-     The property set will be asigned to \a record, and owned by this dialog.
+     The property set will be assigned to \a record, and owned by this dialog.
      If \a newOne is true, the property set will be marked as newly created.
      \return newly created property set. */
     KPropertySet* createPropertySet(int record, const KDbField& field, bool newOne = false);

@@ -1,5 +1,4 @@
-/* This file is part of the KDE project
-   Copyright (C) 2003 Lucijan Busch <lucijan@kde.org>
+w   Copyright (C) 2003 Lucijan Busch <lucijan@kde.org>
    Copyright (C) 2003-2018 Jarosław Staniek <staniek@kde.org>
 
    This library is free software; you can redistribute it and/or
@@ -1488,8 +1487,8 @@ tristate KexiMainWindow::openProject(const KexiProjectData& projectData)
     QTimer::singleShot(1, this, SLOT(slotAutoOpenObjectsLater()));
     if (d->tabbedToolBar) {
         d->tabbedToolBar->showTab("create");// not needed since create toolbar already shows toolbar! move when kexi starts
-        d->tabbedToolBar->hideTab("form");//temporalily until createToolbar is split
-        d->tabbedToolBar->hideTab("report");//temporalily until createToolbar is split
+        d->tabbedToolBar->hideTab("form");// temporarily until createToolbar is split
+        d->tabbedToolBar->hideTab("report");// temporarily until createToolbar is split
 
         // make sure any tab is activated
         d->tabbedToolBar->setCurrentTab(0);

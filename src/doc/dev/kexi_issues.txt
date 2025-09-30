@@ -16,7 +16,7 @@
 	Kexi objects like tables, forms, reports can be put in sort of relation diagram:
 	Easy example: form and report depends on table/query (or more tables and queries).
 
-	This dependency can be called inheriting when we wnat to reuse as many
+	This dependency can be called inheriting when we want to reuse as many
 	as possible properties of parent 'object' in child 'object'.
 
 	Examples of these properties: table colors, columns widths, etc. can be

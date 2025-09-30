@@ -1084,7 +1084,7 @@ KexiMainFormWidgetsFactory::isPropertyVisibleInternal(const QByteArray& classnam
              && property != "text" && property != "indent" && property != "textFormat";
     }
     else if (classname == "KexiDBCheckBox" || classname == "QCheckBox") {
-        //hide text property if the widget is a child of an autofield beause there's already "caption" for this purpose
+        //hide text property if the widget is a child of an autofield because there's already "caption" for this purpose
         if (property == "text" && w && dynamic_cast<KFormDesigner::WidgetWithSubpropertiesInterface*>(w->parentWidget()))
             return false;
         ok = KFormDesigner::WidgetFactory::advancedPropertiesVisible() || property != "autoRepeat";

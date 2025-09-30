@@ -455,7 +455,7 @@ KexiDBAutoField::setFieldTypeInternal(int kexiDBFieldType)
 {
     d->fieldTypeInternal = (KDbField::Type)kexiDBFieldType;
     KDbField::Type fieldType;
-    //find real fied type to use
+    //find real field type to use
     if (d->fieldTypeInternal == KDbField::InvalidType) {
         if (visibleColumnInfo())
             fieldType = KDbField::Text;

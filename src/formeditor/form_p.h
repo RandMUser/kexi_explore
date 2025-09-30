@@ -143,7 +143,7 @@ public:
     //! This string list is used to store the widgets which hasMouseTracking() == true (eg lineedits)
     QStringList *mouseTrackers;
 
-    //! true if slot connection is curently being painted
+    //! true if slot connection is currently being painted
     Connection *connection;
 #endif
 

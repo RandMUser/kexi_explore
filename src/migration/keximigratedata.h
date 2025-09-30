@@ -52,7 +52,7 @@ public:
     const KexiProjectData* destinationProjectData() const;
 
     //! Sets destination project data to @a destinationProjectData.
-    //! The object wil be owned by KexiMigration::Data.
+    //! The object will be owned by KexiMigration::Data.
     //! Previous project data other than @a destinationProjectData will be deleted.
     void setDestinationProjectData(KexiProjectData* destinationProjectData);
 

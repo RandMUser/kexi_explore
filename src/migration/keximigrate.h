@@ -41,7 +41,7 @@ class KexiMigratePluginMetaData;
 
 /*! KexiMigration implementation version.
  It is altered after every change:
- - major number is increased after incompatible change ofthe plugin interface/behavior
+ - major number is increased after incompatible change of the plugin interface/behavior
  - minor number is increased after minor changes
  @note Do not use these constants to get library version information in external code.
        Use KexiMigratePluginMetaData::*version() functions instead.

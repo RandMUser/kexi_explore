@@ -2,7 +2,7 @@
  KEXI Naming Conventions
 
  These rules apply to KEXI Team developers
- There are also guidelines for future naming decissions.
+ There are also guidelines for future naming decisions.
 
  Started: 2003-10-17
  Copyright (C) 2003 KEXI Team
@@ -34,14 +34,14 @@ widgets/<subdirs>
 - default target directory of these docs in html format is: doc/html for all sources
 - one step (..) up from mentioned dirs are places for .doxygen project files used
   for docs generating
-- Single-line comments are created begginning with: //!
-- Multi-line comments are created begginning with /*! or /**
+- Single-line comments are created beginning with: //!
+- Multi-line comments are created beginning with /*! or /**
 - Style of comments (/*! of /**) for given file should be preserved
 
 Example 3.1: Comments for non-void functions, adding information about parameters:
 
 /*! Displays value of \a x.
- \return true if displaying is successfull */
+ \return true if displaying is successful */
 bool display(int x);
 
 Notes for example:
@@ -75,7 +75,7 @@ use \param tag, e.g.:
  \sa bleble
 */
 
--to mark a code fragment that someting is TO DO, you can use \todo tag, e.g.:
+-to mark a code fragment that something is TO DO, you can use \todo tag, e.g.:
 
 /*! \todo (js) it is so hard to implement!
 */

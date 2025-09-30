@@ -54,7 +54,7 @@ MDBMigrate::MDBMigrate(QObject *parent, const QVariantList &args)
 
     // Date format associated with Qt::ISODate: YYYY-MM-DDTHH:MM:SS
     // (where T is a literal).  The following is equivalent to %FT%T, but
-    // backards compatible with old/Windows C libraries.
+    // backwards compatible with old/Windows C libraries.
     // See strftime documentation for more info.
     mdb_set_date_fmt("%Y-%m-%dT%H:%M:%S");
 }
