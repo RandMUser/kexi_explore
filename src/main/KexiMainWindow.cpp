@@ -1,4 +1,5 @@
-w   Copyright (C) 2003 Lucijan Busch <lucijan@kde.org>
+/* This file is part of the KDE project
+   Copyright (C) 2003 Lucijan Busch <lucijan@kde.org>
    Copyright (C) 2003-2018 Jarosław Staniek <staniek@kde.org>
 
    This library is free software; you can redistribute it and/or
