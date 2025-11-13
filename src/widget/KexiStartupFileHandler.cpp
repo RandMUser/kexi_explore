@@ -275,7 +275,7 @@ void KexiStartupFileHandler::updateFilters()
         allfilters += mime.globPatterns();
     }
 
-    //remove duplicates made because upper- and lower-case extenstions are used:
+    //remove duplicates made because upper- and lower-case extensions are used:
     QStringList allfiltersUnique = allfilters.toSet().toList();
     allfiltersUnique.sort();
 
@@ -316,7 +316,7 @@ QString KexiStartupFileDialog::selectedFile() const
   QString path( KFileWidget::selectedFile() );
   qDebug() << "prev selectedFile() ==" << path;
   qDebug() << "locationEdit ==" << locationEdit()->currentText().trimmed();
-  //make sure user-entered path is acceped:
+  //make sure user-entered path is accepted:
 //! @todo KEXI3 setSelection( locationEdit()->currentText().trimmed() );
 // path = KFileWidget::selectedFile();
   path = locationEdit()->currentText().trimmed();

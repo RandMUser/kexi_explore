@@ -81,7 +81,7 @@ private:
 };
 
 /*! @short A graphical view of Form's ObjectTree.
- This is a tree representin hierarchy of form widgets.
+ This is a tree representing hierarchy of form widgets.
  The actually selected widgets are written bold
  and selected. Clicking on items selects the corresponding widgets on the form.
  */

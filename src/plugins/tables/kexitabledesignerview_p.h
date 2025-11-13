@@ -53,7 +53,7 @@ public:
      so addHistoryCommand() wont be executed in slotPropertyChanged() as an answer to setting
      the property.
 
-     If \a forceAddCommand is false (the default) and \a newValue does not differ from curent property value
+     If \a forceAddCommand is false (the default) and \a newValue does not differ from current property value
      (set[propertyName].value()), ChangeFieldPropertyCommand command is not added to the \a commandGroup.
      Otherwise, command is always added.
 

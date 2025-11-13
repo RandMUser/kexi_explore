@@ -235,7 +235,7 @@ include(MacroKexiAddTest)
 ####      Temporarily broken products    ####
 #############################################
 
-# If a product does not build due to some temporary brokeness disable it here,
+# If a product does not build due to some temporary brokenness disable it here,
 # by calling calligra_disable_product with the product id and the reason,
 # e.g.:
 # calligra_disable_product(APP_KEXI "isn't buildable at the moment")

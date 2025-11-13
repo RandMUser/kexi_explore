@@ -188,7 +188,7 @@ bool KexiActionProxy::isSupported(const QString& action_name) const
             if (proxy->isSupported(action_name))
                 return true;
         }
-        return false; //not suported
+        return false; //not supported
     }
     return p != 0;
 }

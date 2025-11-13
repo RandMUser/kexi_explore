@@ -112,11 +112,11 @@ QVariant MapBrowserWidget::serializeData(qreal lat, qreal lon, int zoomLevel)
 
 void MapBrowserWidget::deserializeData(const QVariant& serialized)
 {
-    //qDebug() << "seting new data";
+    //qDebug() << "setting new data";
     QString serializedData = serialized.toString();
     //qDebug() << "serializedData:" << serializedData << ";" << serialized;
     QStringList dataList = serializedData.split(';');
-    //qDebug() << "splited:" << dataList;
+    //qDebug() << "split:" << dataList;
     if (dataList.length()>=3) {
         setAnimationsEnabled(false);
         setCenterLatitude(dataList[0].toDouble());

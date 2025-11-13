@@ -88,7 +88,7 @@ public:
 
     /**
     * Clear all remembered undo/redo-actions. Only
-    * avaiable if \a isAdvancedEditor returns true.
+    * available if \a isAdvancedEditor returns true.
     */
     void clearUndoRedo();
 
@@ -100,7 +100,7 @@ public:
 public Q_SLOTS:
     /*! Sets editor's text to \a text. 'Dirty' flag remains unchanged. */
     void setText(const QString &text);
-    /*! Display the configuration-dialog. Only avaiable if isAdvancedEditor() returns true. */
+    /*! Display the configuration-dialog. Only available if isAdvancedEditor() returns true. */
     void slotConfigureEditor();
 
 protected Q_SLOTS:

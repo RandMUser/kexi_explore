@@ -42,7 +42,7 @@ class ObjectTreeItem;
 //! @short An list of ObjectTreeItem pointers.
 typedef QList<ObjectTreeItem*> ObjectTreeList;
 
-//! @short A QString-based disctionary of ObjectTreeItem pointers.
+//! @short A QString-based dictionary of ObjectTreeItem pointers.
 typedef QHash<QString, ObjectTreeItem*> ObjectTreeHash;
 
 /*!

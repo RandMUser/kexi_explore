@@ -1033,7 +1033,7 @@ void InsertWidgetCommand::execute()
             item->addModifiedProperty(name, w->property(name.data()));
     }
 
-    container->reloadLayout(); // reload the layout to take the new wigdet into account
+    container->reloadLayout(); // reload the layout to take the new widget into account
 
     container->selectWidget(w);
     if (!d->form->isRedoing() && !d->form->library()->internalProperty(w->metaObject()->className(),
@@ -1333,7 +1333,7 @@ void PasteWidgetCommand::moveWidgetBy(QDomElement &el, Container *container, con
         r.translate(10, 10);
     }
 
-    // the pasted wigdet should stay inside container's boundaries
+    // the pasted widget should stay inside container's boundaries
     if (r.x() < 0)
         r.moveLeft(0);
     else if (r.right() > container->widget()->width())

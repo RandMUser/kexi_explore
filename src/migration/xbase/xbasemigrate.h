@@ -65,7 +65,7 @@ class xBaseMigrate : public KexiMigrate, protected xbXBase
     //! Returns a list of index files corresponding to the specific fieldName
     QStringList getIndexFileNames(const QString& tableName, const QString& fieldName);
 
-    //! Mapping tableNames to actual absoolute file name paths
+    //! Mapping tableNames to actual absolute file name paths
     //! XBase only deals with absolute names ( with the .dbf extension ) which is pretty cumbersome
     QHash<QString,QString> m_tableNamePathMap;
 };

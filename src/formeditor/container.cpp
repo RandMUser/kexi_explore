@@ -452,7 +452,7 @@ Container::eventFilter(QObject *s, QEvent *e)
         if (widget()->inherits("ContainerWidget")) {
             QWidget *parentContainer = widget()->parentWidget()->parentWidget()->parentWidget();
             if (parentContainer->inherits("KexiDBForm") || parentContainer->inherits("ContainerWidget")) {
-                // do not display grid on ContainerWidget (e.g. inside of tab widget) becasue it's already done at higher level
+                // do not display grid on ContainerWidget (e.g. inside of tab widget) because it's already done at higher level
                 return false;
             }
         }

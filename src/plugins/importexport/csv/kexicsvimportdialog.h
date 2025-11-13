@@ -213,7 +213,7 @@ private:
       3a. The same algorithm as in 3. is performed for semicolon character.
       3b. The same algorithm as in 3. is performed for comma character.
     4. If the step 3. did not return a delimiter, a character found in step 1. with
-      the highest priority is retured as delimiter. */
+      the highest priority is returned as delimiter. */
     QString detectDelimiterByLookingAtFirstBytesOfFile(QTextStream *inputStream);
 
     /*! Callback, called whenever row is loaded in loadRows(). When inGUI is true,

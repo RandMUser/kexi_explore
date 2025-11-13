@@ -1,4 +1,4 @@
-PROPOSAL: Generic Guidlines For Kexi Development
+PROPOSAL: Generic Guidelines For Kexi Development
 
 Jarosław Staniek
 started: 2003-06-25

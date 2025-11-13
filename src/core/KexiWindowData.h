@@ -23,7 +23,7 @@
 #include <QObject>
 #include "kexicore_export.h"
 
-//! Privides temporary data shared between KexiWindow's views (KexiView's)
+//! Provides temporary data shared between KexiWindow's views (KexiView's)
 /*! Designed for reimplementation, if needed. */
 class KEXICORE_EXPORT KexiWindowData : public QObject
 {

@@ -107,7 +107,7 @@ public:
 
     bool hasSelectedConnection() const;
 
-    /*! @return true if the current file URL meets requied constraints (i.e. the file exists)
+    /*! @return true if the current file URL meets required constraints (i.e. the file exists)
      Shows appropriate message box if needed. */
     bool checkSelectedFile();
 

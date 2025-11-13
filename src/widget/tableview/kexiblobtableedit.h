@@ -67,7 +67,7 @@ public:
     virtual void handleAction(const QString& actionName) override;
 
     /*! Handles copy action for value. The \a value is copied to clipboard in format appropriate
-     for the editor's impementation, e.g. for image cell it can be a pixmap.
+     for the editor's implementation, e.g. for image cell it can be a pixmap.
      \a visibleValue is unused here. Reimplemented after KexiTableEdit. */
     virtual void handleCopyAction(const QVariant& value, const QVariant& visibleValue) override;
 

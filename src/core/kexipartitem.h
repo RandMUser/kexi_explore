@@ -38,7 +38,7 @@ class Info;
  KexiPart::Item stores:
   - identifier (low-level name, for example: table name)
   - part class, eg. "org.kexi-project.table"
-  - caption (visible, i18n'd hight level name, eg. table or query title)
+  - caption (visible, i18n'd high-level name, eg. table or query title)
 */
 class KEXICORE_EXPORT Item
 {

@@ -81,7 +81,7 @@ public:
 
     /*! Setups contents of the cell. As a special case, if there is lookup field schema
      defined, \a val already contains the visible value (usually the text)
-     set by \ref KexiTableView::paintcell(), so there is noo need to lookup the value
+     set by \ref KexiTableView::paintcell(), so there is no need to lookup the value
      in the combo box's popup. */
     virtual void setupContents(QPainter *p, bool focused, const QVariant& val,
                                QString &txt, int &align, int &x, int &y_offset, int &w, int &h) override;

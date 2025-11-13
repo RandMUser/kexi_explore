@@ -111,7 +111,7 @@ public:
      * - queries using the query directly (as subqueries) or via lookup fields
      * - forms and reports that use the query directly as data source or via query.
      *
-     * Scripts referencing the query programatically are not analyzed, so they can fail on next
+     * Scripts referencing the query programmatically are not analyzed, so they can fail on next
      * execution.
      *
      * This method asks the user for approval if there is at least one object that listens for

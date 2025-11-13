@@ -35,7 +35,7 @@ class KDbObject;
  KexiView has 'dirty' flag to indicate that view's data has changed.
  This flag's state is reused by KexiWindow object that contain the view.
  KexiView objects can be also nested, using addChildView(): any actions and 'dirty' flag
- are transmited to parent view in this case.
+ are transmitted to parent view in this case.
 
  KexiView objects are usually allocated within KexiWindow objects by implementing
  KexiPart::createView() method. See query or table part code for examples.
@@ -229,7 +229,7 @@ protected:
                                     bool *cancel);
 
     /*! Tells this view to fully copy existing object's data pointed by \a object on the backend.
-     For example, for database tables it whould copy metadata, copy \a object, so the copy will
+     For example, for database tables it would copy metadata, copy \a object, so the copy will
      have different name, caption and description, and physically copy the table (possibly on
      the server side).
      Called by KexiWindow::storeDataAs().
@@ -299,7 +299,7 @@ protected:
     void setViewWidget(QWidget* w, bool focusProxy = false);
 
     /*! Updates actions (e.g. availability). Reimplement it, if needed (you must
-     call superclass impelmentation at the end!).
+     call superclass implementation at the end!).
      This implementation does nothing for this view but calls updateActions()
      for every child-view of this view.
      called by KexiWindow on window's activation (\a activated is true)

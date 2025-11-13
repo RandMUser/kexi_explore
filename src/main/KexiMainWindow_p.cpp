@@ -390,7 +390,7 @@ void KexiTabbedToolBarStyle::drawControl(ControlElement element, const QStyleOpt
                 newOpt.palette.setBrush(QPalette::Window, hb);
                 newOpt.palette.setBrush(QPalette::Button, hb); // needed e.g. for Plastique style
                 if (mouseOver && (index != tbar->currentIndex() || tbar->mainMenuVisible())) {
-                    // use lower opacity for diplaying hovered tabs
+                    // use lower opacity for displaying hovered tabs
                     origOpacity = painter->opacity();
                     painter->setOpacity(styleName == "qtcurve" ? 0.2 : 0.3);
                     newOpt.state |= State_Selected;

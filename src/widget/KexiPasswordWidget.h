@@ -29,7 +29,7 @@
 #include <QWidget>
 
 /**
- * A widget for requesting a password and optionaly a login from the end user.
+ * A widget for requesting a password and optionally a login from the end user.
  *
  * Requesting a simple password, asynchronous
  */

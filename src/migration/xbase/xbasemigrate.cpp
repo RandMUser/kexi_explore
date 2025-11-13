@@ -366,7 +366,7 @@ void KexiMigration::xBaseMigrate::getConstraints(const QString& tableName, KDbFi
       return;
     }
 
-    // verfiy if this index is on the required field
+    // verify if this index is on the required field
     char buf[256];
     index->GetExpression( buf, 256 );
     QString expressionName = QString::fromLatin1( buf );
@@ -393,7 +393,7 @@ void KexiMigration::xBaseMigrate::getConstraints(const QString& tableName, KDbFi
 
 QStringList KexiMigration::xBaseMigrate::getIndexFileNames(const QString& tableName, const QString& fieldName)
 {
-  // this function needs to return a lits of index files corresponding to the given tablename and field.
+  // this function needs to return a list of index files corresponding to the given tablename and field.
   // The current policy uses the xbsql ( http://www.quaking.demon.co.uk/xbsql/ ) semantics for determining
   // the filenames of the index files
   // index files are assumed to be of the type <tablename>_<fieldname>.ndx or .ntx

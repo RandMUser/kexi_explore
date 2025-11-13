@@ -56,7 +56,7 @@ public:
 
     /*! Creates project data out of connection data @a cdata.
       @a dbname can be provided for server-based connections; it is ignored
-      for file-based onces because in this case name is equal to database's filename
+      for file-based ones because in this case name is equal to database's filename
       (cdata.databaseName()).
       @a caption is for setting project's caption. */
     explicit KexiProjectData(const KDbConnectionData &cdata,

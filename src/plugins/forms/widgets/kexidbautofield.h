@@ -96,7 +96,7 @@ public:
     virtual bool valueChanged() override;
     virtual void clear() override;
 
-    //! Reimplemented to also install \a listenter for internal editor
+    //! Reimplemented to also install \a listener for internal editor
     virtual void installListener(KexiDataItemChangesListener* listener) override;
 
     WidgetType widgetType() const;

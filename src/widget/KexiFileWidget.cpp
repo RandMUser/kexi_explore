@@ -178,7 +178,7 @@ QString KexiFileWidget::selectedFile() const
   QString path( KFileWidget::selectedFile() );
   qDebug() << "prev selectedFile() ==" << path;
   qDebug() << "locationEdit ==" << locationEdit()->currentText().trimmed();
-  //make sure user-entered path is acceped:
+  //make sure user-entered path is accepted:
 //! @todo KEXI3 setSelection( locationEdit()->currentText().trimmed() );
 // path = KFileWidget::selectedFile();
   path = locationEdit()->currentText().trimmed();

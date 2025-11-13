@@ -254,7 +254,7 @@ public Q_SLOTS:
       is opened directly if there's no project opened in the current Kexi main window.
      * If connection shortcut has been found and \a dbName is not provided,
       'kexi --skip-dialog file.kexic' is executed (or the connection is opened
-      directly if there's no porject opened in the current Kexi main window. */
+      directly if there's no project opened in the current Kexi main window. */
     tristate openProject(const QString& aFileName, KDbConnectionData *cdata,
                          const QString& dbName = QString(),
                          const KexiProjectData::AutoOpenObjects& autoopenObjects = KexiProjectData::AutoOpenObjects());
@@ -379,7 +379,7 @@ protected:
     virtual void invalidateSharedActions(QObject *o) override;
 
     /*! Invalidates action availability for current application state.
-     These actions only depend on project availability, not on curently active window. */
+     These actions only depend on project availability, not on currently active window. */
     void invalidateProjectWideActions();
 
     /*! Shows dialog for creating new project, and creates one.
@@ -625,7 +625,7 @@ protected Q_SLOTS:
     //! @todo reenable when ported  bool printItem(KexiPart::Item* item, const KexiSimplePrintingSettings& settings, const QString& titleText = QString());
 
     /*! Shows "print preview" window for \a item.
-     The preview windoe is cached, so \a reload == true is sometimes needed
+     The preview window is cached, so \a reload == true is sometimes needed
      if data or print settings have changed in the meantime.
      \return true on success. */
     bool printPreviewForItem(KexiPart::Item* item, const QString& titleText, bool reload);

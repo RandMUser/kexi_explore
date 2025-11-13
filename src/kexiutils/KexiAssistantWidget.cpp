@@ -129,7 +129,7 @@ void KexiAssistantWidget::setCurrentPage(KexiAssistantPage* page)
         page->focusRecentFocusWidget();
     } else {
         qWarning() << "Missing recent focus widget for" << page
-                   << "-- this cat lead to usability isses; please call "
+                   << "-- this can lead to usability issues; please call "
                       "KexiAssistantPage::setRecentFocusWidget() for that page.";
     }
     if (d->stack.isEmpty() || d->stack.top() != page) {

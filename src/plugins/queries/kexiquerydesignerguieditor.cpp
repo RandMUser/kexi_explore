@@ -453,7 +453,7 @@ KexiQueryDesignerGuiEditor::buildSchema(QString *errMsg)
                 //build relational expression for column variable
                 KDbVariableExpression varExpr(fieldAndTableName);
                 criteriaExpr = KDbBinaryExpression(varExpr, token, criteriaExpr);
-                //critera ok: add it to WHERE section
+                //criteria ok: add it to WHERE section
                 if (whereExpr.isNull()) {
                     whereExpr = criteriaExpr;
                 } else { //first expr.
@@ -1473,7 +1473,7 @@ KDbExpression KexiQueryDesignerGuiEditor::parseExpressionString(const QString& f
         }
     } else if (str.toLower() == "null") {
         valueExpr = KDbConstExpression(KDbToken::SQL_NULL, QVariant());
-    } else {//identfier
+    } else {//identifier
         if (!KDb::isIdentifier(str))
             return KDbExpression();
         valueExpr = KDbVariableExpression(str); // the default is 'fieldname'

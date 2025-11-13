@@ -86,7 +86,7 @@ private:
 
     KexiMigrate* prepareImport(Kexi::ObjectStatus& result);
 
-    /*! Performs import. \return true/false on success/faulure
+    /*! Performs import. \return true/false on success/failure
      or cancelled when user cancelled importing (mainly
      because didn't allow overwriting an existing database by a new one). */
     tristate import();

@@ -113,7 +113,7 @@ public:
 
     KexiDBForm* dbFormWidget() const;
 
-    //! @return true if snapping to grid is enabled. The defalt value is false.
+    //! @return true if snapping to grid is enabled. The default value is false.
     bool isSnapToGridEnabled() const;
 
     bool isResizingEnabled() const;
@@ -154,7 +154,7 @@ public:
 
 public Q_SLOTS:
     //! Implementation for KexiDataAwareObjectInterface
-    //! \return arbitraty value of 10.
+    //! \return arbitrary value of 10.
     virtual int recordsPerPage() const override;
 
     //! Implementation for KexiDataAwareObjectInterface

@@ -11,7 +11,7 @@ KEXI ALTER TABLE ISSUES
 - in the case when a table is already filled with data, we need to perform
   tasks to move that data to a new structure,
   especially if database engine can't do it for us or if the engine
-  wants simply drop the data because convertion cannot be done automatically
+  wants simply drop the data because conversion cannot be done automatically
 - because of above issues, some work needs to be done at the client side
 
 2. What can be altered using ALTER TABLE:
@@ -19,7 +19,7 @@ KEXI ALTER TABLE ISSUES
 		(into a specified position)
 		ADD COLUMN <column_definition> [FIRST | AFTER <col_name> ]
 
-		(adding many colums at the end)
+		(adding many columns at the end)
 		ADD COLUMN <column_definition>,...
 
 2.2 Adding constraints, indices

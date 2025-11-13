@@ -38,7 +38,7 @@ using namespace KFormDesigner;
 class ScriptIO
 {
 public:
-    /*! Save the evnts of a form.
+    /*! Save the events of a form.
      Creates an \<events\> tag, and then one \<event\> tag for each event.
      Each event contains \<sender\> and \<receiver\> tags, with attributes depending on event type. */
     static bool  saveFormEvents(QDomNode &parentNode, FormScript *script);

@@ -42,7 +42,7 @@ public:
     void plugSharedAction(QAction* a);
 
 protected:
-    //! Actions pluged for this widget using plugSharedAction(), available by name.
+    //! Actions plugged for this widget using plugSharedAction(), available by name.
     QHash<QString, QAction*> m_sharedActions;
 };
 

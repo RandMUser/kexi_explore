@@ -28,7 +28,7 @@ Usage:
 
 - {database_name}.old backup file is created before proceeding
 - database_name and table_name must exist
-- new_column_name must not exist and should be valid idetifier
+- new_column_name must not exist and should be valid identifier
 - new_column_type must be one of:
    Byte, ShortInteger, Integer, BigInteger, Boolean, Date, DateTime, Time,
    Float, Double, Text, LongText, BLOB (for images)

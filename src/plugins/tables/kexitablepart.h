@@ -99,7 +99,7 @@ public:
      * - queries using the table directly or via lookup fields
      * - forms and reports that use the table directly as data source or via query.
      *
-     * Scripts referencing the table programatically are not analyzed, so they can fail on next
+     * Scripts referencing the table programmatically are not analyzed, so they can fail on next
      * execution.
      *
      * This method asks the user for approval if there is at least one object that listens for

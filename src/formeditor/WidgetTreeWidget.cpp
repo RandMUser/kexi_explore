@@ -392,7 +392,7 @@ void WidgetTreeWidget::slotSelectionChanged()
         return;
     const bool hadFocus = hasFocus();
     const QList<QTreeWidgetItem*> list( selectedItems() );
-    d->selectWidget_enabled = false; // to avoid execution seleting form's item
+    d->selectWidget_enabled = false; // to avoid execution selecting form's item
                                     // on the tree when selectFormWidget() is called
     d->form->selectFormWidget();
     d->selectWidget_enabled = true;

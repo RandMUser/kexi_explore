@@ -91,7 +91,7 @@ bool KexiDataItemInterface::hasFocusableWidget() const
 void KexiDataItemInterface::setValue(const QVariant& value, const QVariant& add,
                                      bool removeOld, const QVariant* visibleValue)
 {
-    d->disable_signalValueChanged = true; //to prevent emmiting valueChanged()
+    d->disable_signalValueChanged = true; //to prevent emitting valueChanged()
     if (dynamic_cast<QObject*>(this)) {
         /*qDebug() <<
             dynamic_cast<QObject*>(this)->metaObject()->className()

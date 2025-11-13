@@ -121,7 +121,7 @@ KexiScriptDesignView::KexiScriptDesignView(
 
     /*
     plugSharedAction( "data_execute", this, SLOT(execute()) );
-    if(KexiEditor::isAdvancedEditor()) // the configeditor is only in advanced mode avaiable.
+    if(KexiEditor::isAdvancedEditor()) // the configeditor is only in advanced mode available.
         plugSharedAction( "script_config_editor", d->editor, SLOT(slotConfigureEditor()) );
     */
 

@@ -106,7 +106,7 @@ public:
     virtual void setSelectedFile(const QString &name) = 0;
 
     /**
-     * @brief Returns @c true if the current URL meets requied constraints, e.g. exists
+     * @brief Returns @c true if the current URL meets required constraints, e.g. exists
      *
      * Shows appropriate message box if needed.
      */
@@ -155,7 +155,7 @@ public:
     virtual QString currentDir() const;
 
     /**
-     * @brief Connects "file hightlighted" signal to specific receiver
+     * @brief Connects "file highlighted" signal to specific receiver
      *
      * Connects widget's "fileHighlighted(QString)" signal to @a receiver and @a slot. The signal
      * is emit when a file item is selected or highlighted.

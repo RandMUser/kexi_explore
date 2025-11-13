@@ -29,7 +29,7 @@ namespace KexiUtils
 
 //! @short A simple property map
 /*!
-  Some classes may need internal property system, not defined as Qt proprety
+  Some classes may need internal property system, not defined as Qt property
   system and not publicly available (e.g. KexiPart class).
   Property names are not case-sensitive.
   This class is for use by other classes by inheriting.

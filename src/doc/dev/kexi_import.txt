@@ -41,12 +41,12 @@ v) For a given table/column combination, get extended information for
 
    default value
 
-   Alot of this is already catered for in old kexi api, so maybe some
+   A lot of this is already catered for in old kexi api, so maybe some
    chunks fo code could be reused, though a bit of a rewrite is inevitable
    to limit the functionality to the above
 
 Once the table/column information is available then a tableschema object would be
-created and standard kexidb api could create nescessary structure.  For this there
+created and standard kexidb api could create necessary structure.  For this there
 would be 2 modes of operation
 
 A) Structure will be created under new db name, and kexidb api would be used as

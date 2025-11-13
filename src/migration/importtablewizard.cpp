@@ -391,7 +391,7 @@ void ImportTableWizard::arriveSrcDBPage()
 void ImportTableWizard::arriveTableSelectPage(KPageWidgetItem *prevPage)
 {
     if (prevPage == m_alterTablePageItem) {
-        if (m_tableListWidget->count() == 1) { //we was skiping it before
+        if (m_tableListWidget->count() == 1) { //we were skipping it before
             back();
         }
     } else {

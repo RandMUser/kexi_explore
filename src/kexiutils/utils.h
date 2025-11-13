@@ -131,7 +131,7 @@ KEXIUTILS_EXPORT QList<QMetaMethod> methodsForMetaObjectWithParents(
 KEXIUTILS_EXPORT QList<QMetaProperty> propertiesForMetaObject(
     const QMetaObject *metaObject);
 
-//! \return a list with all this class's properties including thise inherited.
+//! \return a list with all this class's properties including this inherited.
 KEXIUTILS_EXPORT QList<QMetaProperty> propertiesForMetaObjectWithInherited(
     const QMetaObject *metaObject);
 
@@ -322,7 +322,7 @@ KEXIUTILS_EXPORT void replaceColors(QPixmap* original, const QColor& color);
  that have to reflect the foreground color. */
 KEXIUTILS_EXPORT void replaceColors(QImage* original, const QColor& color);
 
-/*! @return true if curent color scheme is light.
+/*! @return true if current color scheme is light.
  Lightness of window background is checked to measure this. */
 KEXIUTILS_EXPORT bool isLightColorScheme();
 
@@ -462,7 +462,7 @@ KEXIUTILS_EXPORT void setMargins(QLayout *layout, int value);
 //! A tool for setting temporary value for boolean variable.
 /*! After destruction of the instance, the variable is set back
  to the original value. This class is useful in recursion guards.
- To use it, declare class atrribute of type bool and block it, e.g.:
+ To use it, declare class attribute of type bool and block it, e.g.:
  @code
  bool m_myNonRecursiveFunctionEnabled;
  // ... set m_myNonRecursiveFunctionEnabled initially to true
@@ -663,7 +663,7 @@ KEXIUTILS_EXPORT bool isKDEDesktopSession();
  * Returns @c false if Qt's standard dialogs should be used instead of the operating system native
  * dialogs. Can be used with QColorDialog, QFileDialog and QFontDialog.
  *
- * Depends on the curent desktop in use:
+ * Depends on the current desktop in use:
  * - on Unix (other than macOS) returns @c true if isKDEDesktopSession() is @c true or if desktop
  *   session can't be detected, @c false for other desktops
  * - @c true for all other operating systems, i.e. for MS Windows, macOS, etc.

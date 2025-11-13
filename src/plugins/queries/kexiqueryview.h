@@ -33,7 +33,7 @@ public:
     explicit KexiQueryView(QWidget *parent);
     virtual ~KexiQueryView();
 
-    /*! \return curent parameters for parametrized query */
+    /*! \return current parameters for parametrized query */
     virtual QList<QVariant> currentParameters() const override;
 
 protected:

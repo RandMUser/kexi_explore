@@ -405,7 +405,7 @@ public:
     void showStartProcessMsg(const QStringList& args);
 
     //! Updates Property Editor Pane's visibility for the current window and the @a viewMode view mode.
-    /*! @a info can be provided to hadle cases when current window is not yet defined (in openObject()). */
+    /*! @a info can be provided to handle cases when current window is not yet defined (in openObject()). */
     void updatePropEditorVisibility(Kexi::ViewMode viewMode, KexiPart::Info *info = 0);
 
     //void setTabBarVisible(KMultiTabBar::KMultiTabBarPosition position, int id,
@@ -468,7 +468,7 @@ public:
 #endif
     KexiTabbedToolBar *tabbedToolBar;
     QMap<int, QString> tabsToActivateOnShow;
-    //! poits to kexi part which has been previously used to setup proppanel's tabs using
+    //! points to kexi part which has been previously used to setup proppanel's tabs using
     //! KexiPart::setupCustomPropertyPanelTabs(), in updateCustomPropertyPanelTabs().
     QPointer<KexiPart::Part> partForPreviouslySetupPropertyPanelTabs;
     QMap<KexiPart::Part*, int> recentlySelectedPropertyPanelPages;
@@ -606,7 +606,7 @@ private:
     //! opening can be avoided.
     QSet<int> windowContainers;
 #ifndef KEXI_NO_PROCESS_EVENTS
-    QHash<int, PendingJobType> pendingWindows; //!< part item identifiers for windows whoose opening has been started
+    QHash<int, PendingJobType> pendingWindows; //!< part item identifiers for windows whose opening has been started
     //! @todo QMutex dialogsMutex; //!< used for locking windows and pendingWindows dicts
 #endif
     KexiFindDialog *m_findDialog;
